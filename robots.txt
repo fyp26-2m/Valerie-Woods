@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://fyp26-2m.github.io/Valerie-Woods/sitemap.xml
